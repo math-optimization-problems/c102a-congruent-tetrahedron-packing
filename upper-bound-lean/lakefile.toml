@@ -1,0 +1,29 @@
+name = "tetrahedron_packing_102a"
+version = "0.1.0"
+description = "Machine-checked Lean 4.36.0 upper bound C_102a <= 24999999999999/25000000000000 for the 3D congruent packing density of the regular tetrahedron"
+license = "MIT"
+keywords = ["math", "packing", "tetrahedron", "geometry"]
+defaultTargets = ["Solution", "Challenge"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "Tetrahedron"
+globs = ["Tetrahedron.+"]
+
+[[lean_lib]]
+name = "Challenge"
+roots = ["Challenge"]
+
+[[lean_lib]]
+name = "Solution"
+roots = ["Solution"]
